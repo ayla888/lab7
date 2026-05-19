@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tapsiriq2</title>
+</head>
+<body>
+    <input type="number" id="n1">
+    <input type="number" id="n2">
+
+<button onclick="topla()">
+    +
+</button>
+
+<button onclick="cix()">
+    -
+</button>
+
+<p id="netice"></p>
+
+<script>
+
+function topla() {
+
+    let x = Number(document.getElementById("n1").value);
+
+    let y = Number(document.getElementById("n2").value);
+
+    document.getElementById("netice").innerHTML = x + y;
+}
+
+function cix() {
+
+    let x = Number(document.getElementById("n1").value);
+
+    let y = Number(document.getElementById("n2").value);
+
+    document.getElementById("netice").innerHTML = x - y;
+}
+
+</script>
+</body>
+</html>

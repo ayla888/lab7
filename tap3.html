@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tapsiriq3</title>
+</head>
+<body>
+    <h1 id="count">0</h1>
+
+<button onclick="artirma()">
+    Artir
+</button>
+
+<button onclick="azaltma()">
+    Azalt
+</button>
+
+<script>
+
+let count = 0;
+
+function artirma() {
+
+    count++;
+
+    document.getElementById("count").innerHTML = count;
+}
+
+function azaltma() {
+
+    count--;
+
+    document.getElementById("count").innerHTML = count;
+}
+
+</script>
+</body>
+</html>

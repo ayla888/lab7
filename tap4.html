@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" id="reqem">
+
+<button onclick="Faktorial()">
+    Hesabla
+</button>
+
+<p id="netice"></p>
+
+<script>
+
+function Faktorial() {
+
+    let reqem = Number(document.getElementById("reqem").value);
+
+    let faktorial = 1;
+
+    for(let i = 1; i <= reqem; i++) {
+
+        faktorial = faktorial * i;
+    }
+
+    document.getElementById("netice").innerHTML = faktorial;
+}
+
+</script>
+</body>
+</html>
